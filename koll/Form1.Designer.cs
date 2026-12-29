@@ -1,4 +1,4 @@
-﻿namespace koll
+﻿namespace WindowsFormsApp1
 {
     partial class Form1
     {
@@ -48,6 +48,7 @@
             this.cbSchools.Name = "cbSchools";
             this.cbSchools.Size = new System.Drawing.Size(280, 21);
             this.cbSchools.TabIndex = 0;
+            this.cbSchools.SelectedIndexChanged += new System.EventHandler(this.cbSchools_SelectedIndexChanged_1);
             // 
             // dgvMain
             // 
@@ -56,6 +57,7 @@
             this.dgvMain.Name = "dgvMain";
             this.dgvMain.Size = new System.Drawing.Size(649, 720);
             this.dgvMain.TabIndex = 1;
+            this.dgvMain.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dgvMain_CellContentClick);
             // 
             // btnShowAll
             // 
@@ -65,6 +67,7 @@
             this.btnShowAll.TabIndex = 2;
             this.btnShowAll.Text = "Показать учеников";
             this.btnShowAll.UseVisualStyleBackColor = true;
+            this.btnShowAll.Click += new System.EventHandler(this.btnShowAll_Click_1);
             // 
             // tbFio
             // 
@@ -72,6 +75,7 @@
             this.tbFio.Name = "tbFio";
             this.tbFio.Size = new System.Drawing.Size(232, 20);
             this.tbFio.TabIndex = 3;
+            this.tbFio.TextChanged += new System.EventHandler(this.tbFio_TextChanged);
             // 
             // tbGrade
             // 
@@ -79,6 +83,7 @@
             this.tbGrade.Name = "tbGrade";
             this.tbGrade.Size = new System.Drawing.Size(232, 20);
             this.tbGrade.TabIndex = 4;
+            this.tbGrade.TextChanged += new System.EventHandler(this.tbGrade_TextChanged);
             // 
             // tbPerf
             // 
@@ -86,6 +91,7 @@
             this.tbPerf.Name = "tbPerf";
             this.tbPerf.Size = new System.Drawing.Size(232, 20);
             this.tbPerf.TabIndex = 5;
+            this.tbPerf.TextChanged += new System.EventHandler(this.tbPerf_TextChanged);
             // 
             // btnAddStudent
             // 
@@ -95,6 +101,7 @@
             this.btnAddStudent.TabIndex = 6;
             this.btnAddStudent.Text = "Добавить ученика";
             this.btnAddStudent.UseVisualStyleBackColor = true;
+            this.btnAddStudent.Click += new System.EventHandler(this.btnAddStudent_Click_1);
             // 
             // btnPass
             // 
@@ -104,6 +111,7 @@
             this.btnPass.TabIndex = 7;
             this.btnPass.Text = "Перевести в следующий класс";
             this.btnPass.UseVisualStyleBackColor = true;
+            this.btnPass.Click += new System.EventHandler(this.btnPass_Click_1);
             // 
             // btnSave
             // 
@@ -113,6 +121,7 @@
             this.btnSave.TabIndex = 8;
             this.btnSave.Text = "Сохранить";
             this.btnSave.UseVisualStyleBackColor = true;
+            this.btnSave.Click += new System.EventHandler(this.btnSave_Click_1);
             // 
             // btnLoad
             // 
@@ -122,6 +131,7 @@
             this.btnLoad.TabIndex = 9;
             this.btnLoad.Text = "Загрузить";
             this.btnLoad.UseVisualStyleBackColor = true;
+            this.btnLoad.Click += new System.EventHandler(this.btnLoad_Click_1);
             // 
             // Form1
             // 
@@ -140,6 +150,7 @@
             this.Controls.Add(this.cbSchools);
             this.Name = "Form1";
             this.Text = "Form1";
+            this.Load += new System.EventHandler(this.Form1_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dgvMain)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
